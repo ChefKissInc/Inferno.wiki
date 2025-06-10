@@ -56,4 +56,6 @@ Eject the disk:
 diskutil eject /Volumes/System
 ```
 
-And you're done. Note that you need to now boot with an additional boot argument: `launchd_unsecure_cache=1`.
+And you're done. Note that you now must boot with `launchd_unsecure_cache=1`.
+
+Now, start the emulator once again and wait until data migration completes. You will see the setup screen. Enjoy!
