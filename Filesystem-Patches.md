@@ -3,7 +3,6 @@
 
 ## Attaching The Disk
 
-Attach the main disk image:
 ```sh
 hdiutil attach -imagekey diskimage-class=CRawDiskImage -blocksize 4096 T8030NAND/nvme.1
 ```
