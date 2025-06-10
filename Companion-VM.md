@@ -80,7 +80,7 @@ scp iPhone11,8,iPhone12,1_14.0_18A5351d_Restore.ipsw scp://root@localhost:10222/
 scp root_ticket.der scp://root@localhost:10222/
 ```
 
-## Starting the restore
+## Starting the Restore
 
 > [!NOTE]
 > USB is currently unstable. The reverse SSH connection may cause bandwidth issues. It is recommended that you stop the reverse shell connection previously started before starting the restore.
