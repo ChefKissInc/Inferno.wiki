@@ -2,6 +2,10 @@
 > Do not share any files, such as pre-made modified or unmodified images or decrypted, patched, modified or unmodified firmware, etc.
 > It surely violates Apple's EULA. However, if the EULA violation isn't a crime, the other cases aforementioned may be under your jurisdiction, check your local laws.
 
+## Prerequisites
+
+You must install `pyasn1` from distribution package manager (e.g. pacman, brew, apt, etc) or pip for the python scripts used in this guide.
+
 ## Creating the Disks
 
 ```sh
@@ -76,3 +80,23 @@ unzip ../iPhone11,8,iPhone12,1_14.0_18A5351d_Restore.ipsw
 ```
 
 The largest file in `iPhone11_8_iPhone12_1_14.0_18A5351d_Restore` can be deleted as it's the main OS disk image.
+
+### Creating the AP Ticket
+
+The iOS version we are using is not signed, so we have to forge a ticket.
+
+Use this script: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw/refs/heads/master/create_apticket.py
+
+For your convenience, a ticket shsh is also provided: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw/refs/heads/master/ticket.shsh2
+
+Run the script like this:
+
+```sh
+python3 create_apticket.py n104ap BuildManifest.plist ticket.shsh2 root_ticket.der
+```
+
+> [!NOTE]
+> Windows users may instead need to write `py -3` instead of `python3`.
+
+> [!CAUTION]
+> Do not modify the generated ticket unless you are going to do a fresh restore. The ticket is required for all boot stages, even after installation completes.
