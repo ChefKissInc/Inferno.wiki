@@ -1,7 +1,7 @@
 > [!CAUTION]
 > macOS host or VM required for the following commands. Linux/Windows 3rd party APFS drivers not tested, feel free to do so.
 
-## Attaching The Disk
+## Attaching the Disk
 
 ```sh
 hdiutil attach -imagekey diskimage-class=CRawDiskImage -blocksize 4096 T8030NAND/nvme.1
@@ -24,7 +24,7 @@ sudo ./PatchDYLD.fish # fish shell
 sudo ./PatchDYLD.sh # other shells
 ```
 
-## Disabling The Problematic Launch Services
+## Disabling the Problematic Launch Services
 
 You must currently disable the following launch services from the launch service cache: `com.apple.voicemail.vmd`, `com.apple.CommCenter`, `com.apple.locationd`.
 
