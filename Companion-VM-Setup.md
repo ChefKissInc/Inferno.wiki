@@ -43,28 +43,6 @@ Apply it like so:
 git apply ../idevicerestore.patch
 ```
 
-## Creating the AP Ticket
-
-The iOS version we are using is not signed, so we have to forge a ticket.
-
-Use this script: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw/refs/heads/master/create_apticket.py
-
-For your convenience, a ticket shsh is also provided: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw/refs/heads/master/ticket.shsh2
-
-Before running the script, you must install `pyasn1` from distribution package manager (e.g. pacman, brew, apt, etc) or pip.
-
-Run the script like this:
-
-```sh
-python3 create_apticket.py n104ap BuildManifest.plist ticket.shsh2 root_ticket.der
-```
-
-> [!NOTE]
-> Windows users may instead need to write `py -3` instead of `python3`.
-
-> [!CAUTION]
-> Do not modify the generated ticket unless you are going to do a fresh restore. The ticket is required for all boot stages, even after installation completes.
-
 ## Transferring the IPSW and AP Ticket
 
 You can use a tool such as `scp` to transfer the IPSW into the companion VM. Here is one of the ways to do it:
