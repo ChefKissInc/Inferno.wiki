@@ -4,7 +4,7 @@
 
 ## Prerequisites
 
-You must install `pyasn1` from distribution package manager (e.g. pacman, brew, apt, etc) or pip for the python scripts used in this guide.
+You must install `pyasn1` from your distribution's package manager (e.g. pacman, brew, apt, etc) or pip for the python scripts used in this guide.
 
 ## Creating the Disks
 
