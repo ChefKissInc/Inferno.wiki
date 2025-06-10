@@ -55,5 +55,7 @@ make -j$(sysctl -n hw.logicalcpu)
 ### Linux
 
 ```sh
+mkdir build && cd build
 ../configure --target-list=aarch64-softmmu,x86_64-softmmu --enable-lzfse --disable-werror --enable-nettle --enable-gnutls --enable-gtk --enable-sdl
+make -j$(nproc)
 ```
