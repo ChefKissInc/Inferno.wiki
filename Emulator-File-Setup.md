@@ -6,6 +6,9 @@
 
 You must install `pyasn1` from your distribution's package manager (e.g. pacman, brew, apt, etc) or pip for the python scripts used in this guide.
 
+> [!NOTE]
+> In some parts of the guide, Windows users might instead need to write `py -3` instead of `python3`.
+
 ## Creating the Disks
 
 ```sh
@@ -94,9 +97,6 @@ Run the script like this:
 ```sh
 python3 create_apticket.py n104ap BuildManifest.plist ticket.shsh2 root_ticket.der
 ```
-
-> [!NOTE]
-> Windows users may instead need to write `py -3` instead of `python3`.
 
 > [!CAUTION]
 > Do not modify the generated ticket unless you are going to do a fresh restore. The ticket is required for all boot stages, even after installation completes.
