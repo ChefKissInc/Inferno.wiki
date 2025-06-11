@@ -24,6 +24,9 @@ Set up a Linux virtual machine (preferably something lightweight and without a D
 
 ## iDevice Tool Setup
 
+> [!NOTE]
+> This is done in the companion.
+
 We will be using the 3rd party [libimobiledevice](https://github.com/libimobiledevice) tools. These act similar to Apple's but are open source and cross-platform.
 
 The latest releases are heavily outdated, we must build the tools from source.
@@ -47,6 +50,9 @@ git apply ../idevicerestore.patch
 ```
 
 ## Transferring the IPSW and AP Ticket
+
+> [!NOTE]
+> This is done from the host.
 
 You can use a tool such as `scp` to transfer the IPSW into the companion VM. Here is one of the ways to do it:
 
