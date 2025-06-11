@@ -63,6 +63,6 @@ Eject the disk:
 diskutil eject /Volumes/System
 ```
 
-And you're done. Note that you now must boot with `launchd_unsecure_cache=1`.
+And you're done. Note that you are now unable to boot without the `launchd_unsecure_cache=1` boot arg until you restore the original service cache back.
 
 Now, start the emulator once again and wait until data migration completes. You will see the setup screen. Enjoy!
