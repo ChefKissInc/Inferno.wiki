@@ -1,5 +1,5 @@
 1. [Host Setup](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Host-Setup)
-2. [Companion VM Setup](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Companion-VM-Setup)
-3. [Emulator File Setup](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Emulator-File-Setup)
+2. [Emulator File Setup](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Emulator-File-Setup)
+3. [Companion VM Setup](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Companion-VM-Setup)
 4. [Running & Restoring](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Running-&-Restoring)
 5. [Filesystem Patches](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Filesystem-Patches)
