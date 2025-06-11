@@ -36,6 +36,12 @@ sudo apt-get install -y build-essential libtool meson ninja-build pkg-config lib
 
 ## Building It Yourself
 
+### Clone the Repository
+
+```sh
+git clone https://github.com/ChefKissInc/QEMUAppleSilicon --recursive
+```
+
 ### ARM macOS
 
 ```sh
