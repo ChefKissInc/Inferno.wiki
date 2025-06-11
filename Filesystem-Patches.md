@@ -7,6 +7,12 @@
 hdiutil attach -imagekey diskimage-class=CRawDiskImage -blocksize 4096 nvme.1
 ```
 
+## Enabling Write Access
+
+```sh
+sudo mount -urw /Volumes/System
+```
+
 ## Patching the Dyld Shared Cache
 
 Copy the original dyld into the same directory as the `PatchDYLD.fish` (for fish shell) or `PatchDYLD.sh` (for other shells):
