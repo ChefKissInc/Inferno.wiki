@@ -2,6 +2,9 @@
 > Do not share any files, such as pre-made modified or unmodified images or decrypted, patched, modified or unmodified firmware, etc.
 > It surely violates Apple's EULA. However, if the EULA violation isn't a crime, the other cases aforementioned may be under your jurisdiction, check your local laws.
 
+> [!WARNING]
+> Do not put the files inside the build folder or source tree of the emulator, otherwise you have a high risk of losing them.
+
 ## Prerequisites
 
 You must install `pyasn1` from your distribution's package manager (e.g. pacman, brew, apt, etc) or pip for the python scripts used in this guide.
