@@ -52,7 +52,7 @@ You can use a tool such as `scp` to transfer the IPSW into the companion VM. Her
 
 Allow port forwarding from the guest to the host, i.e. `-nic user,model=virtio-net-pci,hostfwd=tcp::32222-:22` in the QEMU command line.
 
-This will forward the port 22 from the guest to port 32222 on the host.
+This will forward the TCP port 22 from the guest to 32222 on the host.
 
 > [!NOTE]
 > Depending on the Linux distribution, you may need to install and enable sshd, or even configure it.
