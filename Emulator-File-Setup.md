@@ -66,7 +66,7 @@ Can't put a direct link here, Apple might get mad.
 
 Google `Apple ROM Collection`, the result will certainly be *secure* and *fun*.
 
-It must be Cebu B1 for t8030/iPhone 11.
+It must be `Cebu B1` for t8030/iPhone 11.
 
 ## Preparing the SEP firmware
 
