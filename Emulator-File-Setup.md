@@ -38,15 +38,15 @@ Ticket Creation Script: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw
 `img4tool` utility from https://github.com/tihmstar/img4tool
 `img4` utility from https://github.com/xerub/img4lib
 
+### Fetching the Firmware
+
+Download iOS 14.7.1 [ipsw](https://updates.cdn-apple.com/2021SummerFCS/fullrestores/071-73868/321919C4-1F21-4387-936D-B72374C39DD6/iPhone11,8,iPhone12,1_14.7.1_18G82_Restore.ipsw) for `iPhone12,1`.
+
 ### Creating the Ticket
 
 ```sh
 python3 create_septicket.py n104ap BuildManifest.plist ticket.shsh2 sep_root_ticket.der
 ```
-
-### Fetching the Firmware
-
-Download iOS 14.7.1 [ipsw](https://updates.cdn-apple.com/2021SummerFCS/fullrestores/071-73868/321919C4-1F21-4387-936D-B72374C39DD6/iPhone11,8,iPhone12,1_14.7.1_18G82_Restore.ipsw) for `iPhone12,1`.
 
 ### Extract the necessary files
 
