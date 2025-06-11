@@ -26,7 +26,9 @@ QEMUAppleSilicon/build/qemu-img create -f raw sep_ssc 128K
 
 ## Fetching the SEP ROM
 
-Find file from [REDACTED]. Sorry, don't want Apple to get mad. Google "Apple ROM Collection", the result will certainly be *fun*.
+Can't put a direct link here, Apple might get mad.
+
+Google `Apple ROM Collection`, the result will certainly be *secure* and *fun*.
 
 It must be Cebu B1 for t8030/iPhone 11.
 
