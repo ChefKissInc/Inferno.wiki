@@ -50,13 +50,16 @@ git apply ../idevicerestore.patch
 
 You can use a tool such as `scp` to transfer the IPSW into the companion VM. Here is one of the ways to do it:
 
-First, start a reverse SSH connection from the companion to your host:
-```sh
-ssh -fN -R 10222:localhost:22 <host-user-name>@<host-ip-address>
-```
+Allow port forwarding from the guest to the host, i.e. `-nic user,model=virtio-net-pci,hostfwd=tcp::32222-:22` in the QEMU command line.
+
+This will forward the port 22 from the guest to port 32222 on the host.
+
+> [!NOTE]
+> Depending on the Linux distribution, you may need to install and enable sshd, or even configure it.
+> Consult the distribution's manual.
 
 Afterwards, you can copy the IPSW and ticket into the VM like so:
 ```sh
-scp iPhone11,8,iPhone12,1_14.0_18A5351d_Restore.ipsw scp://root@localhost:10222/
-scp root_ticket.der scp://root@localhost:10222/
+scp iPhone11,8,iPhone12,1_14.0_18A5351d_Restore.ipsw scp://YOURUSER@localhost:32222/
+scp root_ticket.der scp://YOURUSER@localhost:32222/
 ```
