@@ -33,7 +33,7 @@ The latest releases are heavily outdated, we must build the tools from source.
 
 More details in each project's README.
 
-Required projects to build from the repositories: `idevicerestore libimobiledevice libimobiledevice-glue libirecovery libplist libtatsu libusbmuxd usbmux` (not in any particular order).
+Required projects to build from the repositories: `idevicerestore libimobiledevice libimobiledevice-glue libirecovery libplist libtatsu libusbmuxd usbmuxd` (not in any particular order).
 
 Example build command:
 ```sh
