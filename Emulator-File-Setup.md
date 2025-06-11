@@ -15,16 +15,16 @@ You must install `pyasn1` from your distribution's package manager (e.g. pacman,
 ## Creating the Disks
 
 ```sh
-QEMUAppleSilicon/build/qemu-img create -f raw nvme.1 16G # or 32G
-QEMUAppleSilicon/build/qemu-img create -f raw nvme.2 8M
-QEMUAppleSilicon/build/qemu-img create -f raw nvme.3 128K
-QEMUAppleSilicon/build/qemu-img create -f raw nvme.4 8K
-QEMUAppleSilicon/build/qemu-img create -f raw nvram  8K
-QEMUAppleSilicon/build/qemu-img create -f raw nvme.6 4K
-QEMUAppleSilicon/build/qemu-img create -f raw nvme.7 1M
-QEMUAppleSilicon/build/qemu-img create -f raw nvme.8 3M
-QEMUAppleSilicon/build/qemu-img create -f raw sep_nvram 2K
-QEMUAppleSilicon/build/qemu-img create -f raw sep_ssc 128K
+./QEMUAppleSilicon/build/qemu-img create -f raw nvme.1 16G # or 32G
+./QEMUAppleSilicon/build/qemu-img create -f raw nvme.2 8M
+./QEMUAppleSilicon/build/qemu-img create -f raw nvme.3 128K
+./QEMUAppleSilicon/build/qemu-img create -f raw nvme.4 8K
+./QEMUAppleSilicon/build/qemu-img create -f raw nvram  8K
+./QEMUAppleSilicon/build/qemu-img create -f raw nvme.6 4K
+./QEMUAppleSilicon/build/qemu-img create -f raw nvme.7 1M
+./QEMUAppleSilicon/build/qemu-img create -f raw nvme.8 3M
+./QEMUAppleSilicon/build/qemu-img create -f raw sep_nvram 2K
+./QEMUAppleSilicon/build/qemu-img create -f raw sep_ssc 128K
 ```
 
 ## iOS Firmware
@@ -38,6 +38,7 @@ Download iOS 14.0 beta 5 [ipsw](https://updates.cdn-apple.com/2020SummerSeed/ful
 ```sh
 mkdir iPhone11_8_iPhone12_1_14.0_18A5351d_Restore && cd iPhone11_8_iPhone12_1_14.0_18A5351d_Restore
 unzip ../iPhone11,8,iPhone12,1_14.0_18A5351d_Restore.ipsw
+cd ..
 ```
 
 The largest file in `iPhone11_8_iPhone12_1_14.0_18A5351d_Restore` can be deleted as it's the main OS disk image.
