@@ -1,5 +1,8 @@
 ## Running the emulated iPhone
 
+> [!NOTE]
+> This is done in the host.
+
 Example command:
 
 ```sh
@@ -26,6 +29,9 @@ For restore, you must set the ramdisk. For example: `-initrd iPhone11_8_iPhone12
 > On Linux and Windows: add `-display gtk,zoom-to-fit=on,show-cursor=on` or `-display sdl,show-cursor=on`
 
 ## Starting the Restore
+
+> [!NOTE]
+> This is done in the companion.
 
 > [!NOTE]
 > USB is currently unstable. The reverse SSH connection previously created may cause bandwidth issues. It is recommended that you stop it before starting the restore.
