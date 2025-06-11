@@ -4,7 +4,7 @@
 ## Attaching the Disk
 
 ```sh
-hdiutil attach -imagekey diskimage-class=CRawDiskImage -blocksize 4096 T8030NAND/nvme.1
+hdiutil attach -imagekey diskimage-class=CRawDiskImage -blocksize 4096 nvme.1
 ```
 
 ## Patching the Dyld Shared Cache
