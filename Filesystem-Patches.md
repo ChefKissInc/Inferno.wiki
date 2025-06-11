@@ -11,7 +11,7 @@ hdiutil attach -imagekey diskimage-class=CRawDiskImage -blocksize 4096 nvme.1
 
 ```sh
 sudo diskutil enableownership /Volumes/System
-mount -urw /Volumes/System
+sudo mount -urw /Volumes/System
 ```
 
 ## Patching the Dyld Shared Cache
