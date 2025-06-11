@@ -10,7 +10,8 @@ hdiutil attach -imagekey diskimage-class=CRawDiskImage -blocksize 4096 nvme.1
 ## Enabling Write Access
 
 ```sh
-sudo mount -urw /Volumes/System
+sudo diskutil enableownership /Volumes/System
+mount -urw /Volumes/System
 ```
 
 ## Patching the Dyld Shared Cache
@@ -26,8 +27,8 @@ Patch script:
 
 Run like so:
 ```sh
-sudo ./PatchDYLD.fish # fish shell
-sudo ./PatchDYLD.sh # other shells
+sudo chmod +x ./PatchDYLD.fish && sudo ./PatchDYLD.fish # fish shell
+sudo chmod +x ./PatchDYLD.sh && sudo ./PatchDYLD.sh # other shells
 ```
 
 ## Disabling the Problematic Launch Services
