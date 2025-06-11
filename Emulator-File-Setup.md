@@ -37,7 +37,9 @@ It must be Cebu B1 for t8030/iPhone 11.
 ### Prerequisites
 
 Ticket Creation Script: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw/refs/heads/master/create_septicket.py
+
 `img4tool` utility from https://github.com/tihmstar/img4tool
+
 `img4` utility from https://github.com/xerub/img4lib
 
 ### Fetching the Firmware
