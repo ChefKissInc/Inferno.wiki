@@ -7,7 +7,7 @@
 
 ## Prerequisites
 
-You must install `pyasn1` from your distribution's package manager (e.g. pacman, brew, apt, etc) or pip for the python scripts used in this guide.
+You must install `pyasn1` and `pyasn1-modules` from your distribution's package manager (e.g. pacman, brew, apt, etc) or pip for the python scripts used in this guide.
 
 > [!NOTE]
 > In some parts of the guide, Windows users might instead need to write `py -3` instead of `python3`.
@@ -54,7 +54,7 @@ For your convenience, a ticket shsh is also provided: https://github.com/ChefKis
 Run the script like this:
 
 ```sh
-python3 create_apticket.py n104ap BuildManifest.plist ticket.shsh2 root_ticket.der
+python3 create_apticket.py n104ap iPhone11_8_iPhone12_1_14.0_18A5351d_Restore/BuildManifest.plist ticket.shsh2 root_ticket.der
 ```
 
 > [!CAUTION]
@@ -88,13 +88,13 @@ Download iOS 14.7.1 [ipsw](https://updates.cdn-apple.com/2021SummerFCS/fullresto
 ### Creating the Ticket
 
 ```sh
-python3 create_septicket.py n104ap BuildManifest.plist ticket.shsh2 sep_root_ticket.der
+python3 create_septicket.py n104ap iPhone11_8_iPhone12_1_14.0_18A5351d_Restore/BuildManifest.plist ticket.shsh2 sep_root_ticket.der
 ```
 
 ### Extract the necessary files
 
 ```sh
-mkdir temporary && cd temporary
+mkdir iPhone11,8,iPhone12,1_14.7.1_18G82_Restore && cd iPhone11,8,iPhone12,1_14.7.1_18G82_Restore
 unzip ../iPhone11,8,iPhone12,1_14.7.1_18G82_Restore.ipsw
 cd ..
 ```
@@ -102,7 +102,7 @@ cd ..
 ### Decrypting the Firmware
 
 ```sh
-img4tool -e --iv THE_SEP_FW_IV --key THE_SEP_FW_KEY -o sep-firmware.n104.RELEASE temporary/Firmware/all_flash/sep-firmware.n104.RELEASE.img4
+img4tool -e --iv THE_SEP_FW_IV --key THE_SEP_FW_KEY -o sep-firmware.n104.RELEASE iPhone11,8,iPhone12,1_14.7.1_18G82_Restore/Firmware/all_flash/sep-firmware.n104.RELEASE.img4
 ```
 
 ### Repackaging the Firmware to an IMG4
