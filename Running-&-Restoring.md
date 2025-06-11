@@ -33,7 +33,7 @@ For restore, you must set the ramdisk. For example: `-initrd iPhone11_8_iPhone12
 > [!NOTE]
 > This is done in the companion.
 
-> [!NOTE]
+> [!CAUTION]
 > USB is currently unstable. The reverse SSH connection previously created may cause bandwidth issues. It is recommended that you stop it before starting the restore.
 > e.g. `killall ssh`
 
@@ -42,6 +42,6 @@ The restore can now be started with the following command:
 idevicerestore --erase --restore-mode -i 0x1122334455667788 iPhone11,8,iPhone12,1_14.0_18A5351d_Restore.ipsw -T root_ticket.der
 ```
 
-> [!NOTE]
+> [!WARNING]
 > To complete data migration, the iOS VM must currently be closed after first stage restore is complete, and have filesystem patches applied.
 > You must close it in time to ensure data migration will be able to finish properly with the workarounds applied.
