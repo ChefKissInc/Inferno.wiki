@@ -18,6 +18,8 @@ QEMUAppleSilicon/build/qemu-system-aarch64 -M t8030,trustcache=iPhone11_8_iPhone
 -drive file=nvme.7,format=raw,if=none,id=drive.7 -device nvme-ns,drive=drive.7,bus=nvme-bus.0,nsid=7,nstype=8,logical_block_size=4096,physical_block_size=4096
 ```
 
+For restore, you must set the ramdisk. For example: `-initrd iPhone11_8_iPhone12_1_14.0_18A5351d_Restore/038-44135-124.dmg`.
+
 > [!NOTE]
 > The cursor will be hidden when hovering over the screen. The window may also be gigantic. To fix this:
 > On macOS: add `-display cocoa,zoom-to-fit=on,zoom-interpolation=on,show-cursor=on`
