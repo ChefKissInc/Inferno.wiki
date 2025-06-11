@@ -5,7 +5,7 @@ Grab a build from the Actions tab for your operating system or build it yourself
 ### macOS
 
 ```sh
-brew install glib libtasn1 meson ninja pixman gnutls libgcrypt pkgconf lzfse capstone nettle ncurses libslirp libssh libpng jpeg-turbo zstd
+brew install libtool glib libtasn1 meson ninja pixman gnutls libgcrypt pkgconf lzfse capstone nettle ncurses libslirp libssh libpng jpeg-turbo zstd
 ```
 
 ### Linux
