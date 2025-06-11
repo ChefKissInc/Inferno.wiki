@@ -17,7 +17,10 @@ The remote USB solution has the following settings:
 
 ## VM Setup
 
-Set up a Linux virtual machine (preferably something lightweight and without a DE, e.g. Artix Linux) the same way as regular QEMU.
+Set up a Linux virtual machine (preferably something lightweight and without a DE, e.g. Arch Linux or Artix Linux) the same way as regular QEMU.
+
+> [!NOTE]
+> If not using a systemd-based Linux distribution, additional setup for udev rules and service startup might be required.
 
 ## iDevice Tool Setup
 
