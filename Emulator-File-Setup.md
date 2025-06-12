@@ -15,7 +15,7 @@ You must install `pyasn1` and `pyasn1-modules` from your distribution's package 
 ## Creating the Disks
 
 ```sh
-./QEMUAppleSilicon/build/qemu-img create -f raw nvme.1 16G # or 32G
+./QEMUAppleSilicon/build/qemu-img create -f raw nvme.1 16G
 ./QEMUAppleSilicon/build/qemu-img create -f raw nvme.2 8M
 ./QEMUAppleSilicon/build/qemu-img create -f raw nvme.3 128K
 ./QEMUAppleSilicon/build/qemu-img create -f raw nvme.4 8K
@@ -26,6 +26,9 @@ You must install `pyasn1` and `pyasn1-modules` from your distribution's package 
 ./QEMUAppleSilicon/build/qemu-img create -f raw sep_nvram 2K
 ./QEMUAppleSilicon/build/qemu-img create -f raw sep_ssc 128K
 ```
+
+> [!NOTE]
+> The `nvme.1` can also be 32G.
 
 ## iOS Firmware
 
