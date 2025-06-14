@@ -34,8 +34,7 @@ For restore, you must set the ramdisk. For example: `-initrd iPhone11_8_iPhone12
 > This is done in the companion.
 
 > [!CAUTION]
-> USB is currently unstable. The any SSH connection may cause bandwidth issues. It is recommended that you disconnect them before restore.
-> e.g. `killall ssh`
+> USB is currently unstable. Things like SSH connections may cause resource constraints. We recommend disconnecting from them before restore.
 
 The restore can now be started with the following command:
 ```sh
