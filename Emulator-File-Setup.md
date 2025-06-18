@@ -86,7 +86,7 @@ Ticket Creation Script: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw
 Download iOS 14.7.1 [ipsw](https://updates.cdn-apple.com/2021SummerFCS/fullrestores/071-73868/321919C4-1F21-4387-936D-B72374C39DD6/iPhone11,8,iPhone12,1_14.7.1_18G82_Restore.ipsw) for `iPhone12,1`.
 
 > [!NOTE]
-> Only the firmware (`sep-firmware.n104.RELEASE.img4`) itself should be taken from this ipsw. Files such as the `BuildManifest` should be from 14.0 beta 5.
+> Only the firmware (`sep-firmware.n104.RELEASE.im4p`) itself should be taken from this ipsw. Files such as the `BuildManifest` should be from 14.0 beta 5.
 
 ### Creating the Ticket
 
