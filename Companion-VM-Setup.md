@@ -37,7 +37,7 @@ Required projects to build from the repositories: `idevicerestore libimobiledevi
 
 Example build command:
 ```sh
-PKG_CONFIG_PATHS=/usr/local/lib/pkgconfig/ ./autogen.sh && make -j$(nproc) && sudo make install
+PKG_CONFIG_PATH=/usr/local/lib/pkgconfig/ ./autogen.sh && make -j$(nproc) && sudo make install
 ```
 
 For `idevicerestore`, you must apply the following small patch for the restore to succeed:
