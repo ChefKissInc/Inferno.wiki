@@ -9,12 +9,14 @@ Just restart the emulator until it works, for now.
 
 ## Kernel panic "cannot find IOAESAccelerator".
 
-Disk corrupted or similar. `sync` command after creating/editing the disks may help.
+User error. Likely one of two cases:
+- Disk corrupted or similar. `sync` command after creating/editing the disks may help.
+- Attempting to boot restore without the restore ramdisk. Specify it with `-initrd` as mentioned in the guide.
 
 ## Kernel panic similar to "panic(cpu 0 caller 0xfffffff009686590): "dart-sep (0xffffffe19b81c000): DART(DART) error: SID 0 TTBR invalid exception on read with DVA 0 (TTBR 0 SEG 0 PTE 0) ERROR_STATUS 0x80000001 TIME 0x45270237 TTE 0xffffffffffffffff AXI_ID 0)""
 
-Bad SEP ROM or SEP Firmware.
+User error. Bad SEP ROM or SEP Firmware.
 
-## After mounting disk, cannot make it read-write.
+## Can't mount disk or (re)mount it as read-write.
 
-Outdated macOS version or other APFS driver.
+User error. Outdated macOS version or other APFS driver.
