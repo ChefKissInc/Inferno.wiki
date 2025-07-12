@@ -42,7 +42,7 @@ PKG_CONFIG_PATH=/usr/local/lib/pkgconfig/ ./autogen.sh && make -j$(nproc) && sud
 
 For `idevicerestore`, you must apply the following small patch for the restore to succeed:
 
-[idevicerestore.patch](https://github.com/user-attachments/files/20678871/idevicerestore.patch)
+[idevicerestore.patch](https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw/refs/heads/master/idevicerestore.patch)
 
 Apply it like so:
 ```sh
