@@ -88,7 +88,7 @@ python3 create_septicket.py n104ap iPhone11_8_iPhone12_1_14.0_18A5351d_Restore/B
 ### Decrypting the Firmware
 
 ```sh
-img4tool -e --iv THE_SEP_FW_IV --key THE_SEP_FW_KEY -o sep-firmware.n104.RELEASE iPhone11_8_iPhone12_1_14.0_18A5351d_Restore/Firmware/all_flash/sep-firmware.n104.RELEASE.im4p
+img4 -i iPhone11_8_iPhone12_1_14.0_18A5351d_Restore/Firmware/all_flash/sep-firmware.n104.RELEASE.im4p -o sep-firmware.n104.RELEASE -k THE_SEP_FW_IV_AND_THE_SEP_FW_KEY_CONCATENATED
 ```
 
 You can find the keys by googling "iOS firmware keys".
