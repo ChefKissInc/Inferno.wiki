@@ -33,7 +33,7 @@ sudo apt-get install -y build-essential libtool meson ninja-build pkg-config lib
 > make -j$(nproc)
 > sudo make install
 > ```
-> Afterwards, in the configure command, you will need to specify `PKG_CONFIG_PATH`, like so: `PKG_CONFIG_PATH=/usr/local/lib64/pkgconfig ../configure [omitted for brevity]`
+> In a later step, in the (QEMU) configure command, you will need to specify `PKG_CONFIG_PATH`, like so: `PKG_CONFIG_PATH=/usr/local/lib64/pkgconfig ../configure [omitted for brevity]`
 
 ## Building It Yourself
 
