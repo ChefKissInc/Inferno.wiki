@@ -3,17 +3,17 @@ The USB of the emulated iPhone cannot connect to the host computer at the moment
 Instead, it connects to another VM running on the same machine (via UNIX socket or TCP) or another machine (via TCP).
 
 The remote USB solution has the following settings:
-- On the iPhone, specified in the `-M` flag:
-  - `usb-conn-type`: `unix` (default), `ipv4`, or `ipv6`. self-explanatory.
-  - `usb-conn-addr`: Path or IP address, UNIX socket uses path. UNIX sockets are not supported on Windows.
-  - `usb-conn-port`: Server port. Only applicable for `ipv4` and `ipv6`.
-  - examples: no specification (uses default), `-M t8030,...,usb-conn-type=ipv4,usb-conn-addr=127.0.0.1,usb-conn-port=8030`
+- On the iPhone, optionally (defaults to `unix`) specified in the `-M` flag:
+  - `usb-conn-type`: `unix` (default), `ipv4`, or `ipv6`. UNIX sockets are not supported on Windows.
+  - `usb-conn-addr`: File path for `unix`, IP address for `ipv4` and `ipv6`.
+  - `usb-conn-port`: Server port for use with `ipv4` and `ipv6` only.
+  - examples: `-M t8030,...,usb-conn-type=ipv4,usb-conn-addr=127.0.0.1,usb-conn-port=8030`
 - On the companion VM, using `-device usb-tcp-remote`:
   - same as the iPhone, but without the `usb-` prefix.
-  - examples: `-usb -device usb-ehci,id=ehci -device usb-tcp-remote,bus=ehci.0`,  `-usb -device usb-ehci,id=ehci -device usb-tcp-remote,conn-type=ipv4,conn-addr=127.0.0.1,conn-port=8030,bus=ehci.0`
+  - examples: `-usb -device usb-ehci,id=ehci -device usb-tcp-remote,bus=ehci.0` (defaults to `unix`),  `-usb -device usb-ehci,id=ehci -device usb-tcp-remote,conn-type=ipv4,conn-addr=127.0.0.1,conn-port=8030,bus=ehci.0`
 
 > [!CAUTION]
-> The companion VM must always be started before the emulated iPhone, otherwise no USB connection is established.
+> The companion VM must always be started before the emulated iPhone otherwise no USB connection is established.
 
 ## VM Setup
 
@@ -36,6 +36,7 @@ More details in each project's README.
 Required projects to build from the repositories: `idevicerestore libimobiledevice libimobiledevice-glue libirecovery libplist libtatsu libusbmuxd usbmuxd` (not in any particular order).
 
 Example build command:
+
 ```sh
 PKG_CONFIG_PATH=/usr/local/lib/pkgconfig/ ./autogen.sh && make -j$(nproc) && sudo make install
 ```
