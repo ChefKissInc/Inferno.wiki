@@ -15,14 +15,14 @@ You must install `pyasn1` and `pyasn1-modules` from your distribution's package 
 ## Creating the Disks
 
 ```sh
-./QEMUAppleSilicon/build/qemu-img create -f raw nvme.1 16G
-./QEMUAppleSilicon/build/qemu-img create -f raw nvme.2 8M
-./QEMUAppleSilicon/build/qemu-img create -f raw nvme.3 128K
-./QEMUAppleSilicon/build/qemu-img create -f raw nvme.4 8K
+./QEMUAppleSilicon/build/qemu-img create -f raw root 16G
+./QEMUAppleSilicon/build/qemu-img create -f raw firmware 8M
+./QEMUAppleSilicon/build/qemu-img create -f raw syscfg 128K
+./QEMUAppleSilicon/build/qemu-img create -f raw ctrl_bits 8K
 ./QEMUAppleSilicon/build/qemu-img create -f raw nvram  8K
-./QEMUAppleSilicon/build/qemu-img create -f raw nvme.6 4K
-./QEMUAppleSilicon/build/qemu-img create -f raw nvme.7 1M
-./QEMUAppleSilicon/build/qemu-img create -f raw nvme.8 3M
+./QEMUAppleSilicon/build/qemu-img create -f raw effaceable 4K
+./QEMUAppleSilicon/build/qemu-img create -f raw calibration 1M
+./QEMUAppleSilicon/build/qemu-img create -f raw panic_log 3M
 ./QEMUAppleSilicon/build/qemu-img create -f raw sep_nvram 2K
 ./QEMUAppleSilicon/build/qemu-img create -f raw sep_ssc 128K
 ```
