@@ -2,6 +2,8 @@
 
 For the "Welcome to iPhone" screen, just restart the emulator after like 30 seconds to a minute (to allow the disk changes to flush).
 
+See also https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Running-&-Restoring#using-the-devices-buttons
+
 ## The emulator may get stuck near "skipping unencrypted volume" or "SEP accepted IMG4".
 
 Just restart the emulator until it works, for now.
