@@ -45,3 +45,19 @@ idevicerestore --erase --restore-mode -i 0x1122334455667788 iPhone11,8,iPhone12,
 > To complete data migration, the iOS VM must currently be closed after first stage restore is complete, and have filesystem patches applied.
 > You must close it in time to ensure data migration will be able to finish properly with the workarounds applied.
 > You will know that restore has been completed from idevicerestore finishing and the screen of the iOS VM going blank.
+
+## Using the device's buttons
+
+| Key Press | Action              |
+|-----------|---------------------|
+| `F1`      | Force shutdown      |
+| `F2`      | Toggle ringer       |
+| `F3`      | Volume up           |
+| `F4`      | Volume down         |
+| `F5`      | Toggle power button |
+| `F6`      | Go to home screen   |
+| `F7`      | Go to app switcher  |
+| `F8`      | Help                |
+| `F9`      | Help Double         |
+| `F10`     | Hall Effect 1       |
+| `F11`     | Hall Effect         |
