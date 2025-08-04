@@ -2,8 +2,6 @@
 
 For the "Welcome to iPhone" screen, just restart the emulator after like 30 seconds to a minute (to allow the disk changes to flush).
 
-The key `F7` works as home and `F8` for the app switcher. You can also use Assistive Touch.
-
 ## The emulator may get stuck near "skipping unencrypted volume" or "SEP accepted IMG4".
 
 Just restart the emulator until it works, for now.
