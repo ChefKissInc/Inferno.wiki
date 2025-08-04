@@ -7,7 +7,7 @@ The remote USB solution has the following settings:
   - `usb-conn-type`: `unix` (default), `ipv4`, or `ipv6`. UNIX sockets are not supported on Windows.
   - `usb-conn-addr`: File path for `unix`, IP address for `ipv4` and `ipv6`.
   - `usb-conn-port`: Server port for use with `ipv4` and `ipv6` only.
-  - examples: `-M t8030,...,usb-conn-type=ipv4,usb-conn-addr=127.0.0.1,usb-conn-port=8030`
+  - for example: `-M t8030,...,usb-conn-type=ipv4,usb-conn-addr=127.0.0.1,usb-conn-port=8030`
 - On the companion VM, using `-device usb-tcp-remote`:
   - same as the iPhone, but without the `usb-` prefix.
   - examples: `-usb -device usb-ehci,id=ehci -device usb-tcp-remote,bus=ehci.0` (defaults to `unix`),  `-usb -device usb-ehci,id=ehci -device usb-tcp-remote,conn-type=ipv4,conn-addr=127.0.0.1,conn-port=8030,bus=ehci.0`
