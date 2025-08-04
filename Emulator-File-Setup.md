@@ -28,7 +28,7 @@ You must install `pyasn1` and `pyasn1-modules` from your distribution's package 
 ```
 
 > [!NOTE]
-> The `nvme.1` can also be 32G.
+> The `root` can also be 32G.
 
 ## iOS Firmware
 
