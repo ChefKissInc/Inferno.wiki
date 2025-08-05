@@ -1,6 +1,7 @@
 > [!CAUTION]
 > Do not share any files, such as pre-made modified or unmodified images or decrypted, patched, modified or unmodified firmware, etc.
-> It surely violates Apple's EULA. However, if the EULA violation isn't a crime, the other cases aforementioned may be under your jurisdiction, check your local laws.
+> Do not automate the download, setup, patching, or anything related or similar of images, firmware, and any other files.
+> That all surely violates Apple's EULA. EULA violations or any of the aforementioned actions may be a crime in your jurisdiction.
 
 > [!WARNING]
 > Do not put the files inside the build folder or source tree of the emulator, otherwise you have a high risk of losing them.
