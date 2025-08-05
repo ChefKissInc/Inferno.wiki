@@ -1,6 +1,8 @@
 > [!CAUTION]
 > Do not share any files, such as pre-made modified or unmodified images or decrypted, patched, modified or unmodified firmware, etc.
+>
 > Do not automate the download, setup, patching, or anything related or similar of images, firmware, and any other files.
+>
 > That all surely violates Apple's EULA. EULA violations or any of the aforementioned actions may be a crime in your jurisdiction.
 
 > [!WARNING]
