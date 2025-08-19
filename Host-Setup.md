@@ -26,9 +26,9 @@ sudo apt-get install -y build-essential libtool meson ninja-build pkg-config lib
 > [!WARNING]
 > Some distributions may ship a version of Nettle that is too old. In which case you must build nettle manually:
 > ```sh
-> wget https://ftp.gnu.org/gnu/nettle/nettle-3.10.1.tar.gz
-> tar -xvf nettle-3.10.1.tar.gz
-> cd nettle-3.10.1
+> wget https://ftpmirror.gnu.org/gnu/nettle/nettle-3.10.2.tar.gz
+> tar -xvf nettle-3.10.2.tar.gz
+> cd nettle-3.10.2
 > ./configure
 > make -j$(nproc)
 > sudo make install
