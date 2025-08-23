@@ -1,5 +1,7 @@
 > [!CAUTION]
 > Do not share any files, such as pre-made modified or unmodified images or decrypted, patched, modified or unmodified firmware, etc.
+> 
+> Do not share any IVs or keys.
 >
 > Do not automate the download, setup, patching, or anything related or similar of images, firmware, and any other files.
 >
