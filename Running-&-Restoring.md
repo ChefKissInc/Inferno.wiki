@@ -52,12 +52,23 @@ idevicerestore --erase --restore-mode -i 0x1122334455667788 iPhone11,8,iPhone12,
 |-----------|---------------------|
 | `F1`      | Force shutdown      |
 | `F2`      | Toggle ringer       |
-| `F3`      | Volume up           |
-| `F4`      | Volume down         |
-| `F5`      | Toggle power button |
-| `F6`      | Go to home screen   |
-| `F7`      | Go to app switcher  |
-| `F8`      | Help                |
-| `F9`      | Help Double         |
-| `F10`     | Hall Effect 1       |
-| `F11`     | Hall Effect         |
+| `F3`      | Volume down         |
+| `F4`      | Volume up           |
+| `F5`      | Power/Side button   |
+| `F6`      | Home/Menu button    |
+| `F7`      | Help                |
+| `F8`      | Help Double         |
+| `F9`      | Hall Effect 1       |
+| `F10`     | Hall Effect         |
+
+### Trigger SOS/Slide-to-power-down screen
+
+Hold volume up, and then hold side button after around half a second (not both at the same time).
+
+### Go to the Home Screen
+
+Press the Home button once.
+
+### Open the App Switcher
+
+Press the Home button twice.
