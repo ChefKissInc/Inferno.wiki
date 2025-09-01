@@ -3,7 +3,7 @@
 
 Welcome to Apple Silicon emulation.
 
-Currently, only the iPhone 11 on iOS 14.0 beta 5 is supported.
+Only the iPhone 11 running iOS 14.0 beta 5 is implemented currently.
 
 Instruction order is in the sidebar.
 
