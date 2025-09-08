@@ -21,3 +21,15 @@ User error. Bad SEP ROM or SEP Firmware.
 ## Can't mount disk or (re)mount it as read-write.
 
 User error. Outdated macOS version or other APFS driver.
+
+## Do the iServices like iCloud, App Store, etc work?
+
+No. Not yet at least.
+
+## Do biometrics and passcode work?
+
+No.
+
+## Does NFC/Apple Pay work?
+
+No....? Stop asking stupid questions.
