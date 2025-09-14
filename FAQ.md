@@ -24,7 +24,7 @@ User error. Outdated macOS version or other APFS driver.
 
 ## Do the iServices like iCloud, App Store, etc work?
 
-No. Not yet at least.
+No. Not yet at least. They possibly require something iOS refers to as the "Legacy FairPlay Key Descrambler" AES (hardware) command.
 
 ## Do biometrics and passcode work?
 
