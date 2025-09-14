@@ -28,8 +28,18 @@ No. Not yet at least.
 
 ## Do biometrics and passcode work?
 
-No.
+No. Feel free to implement PKA for the latter.
 
 ## Does NFC/Apple Pay work?
 
 No....? Stop asking stupid questions.
+
+Maybe in the future. Imaging being at [big coffee chain] and being asked if you can pay with Apple Pay. And you say "sure", while pulling out your Android device and starting the emulator.
+
+## Error "at24c-eeprom: Backing file size 65536 != 2048".
+
+The sep_nvram file size got consolidated.
+
+For Linux and macOS, use this command: `truncate -c -s 64K [path to disk images]/sep_nvram`
+
+For Windows: You're on your own. Just increase the file size to 65536 bytes while keeping the file contents intact.
