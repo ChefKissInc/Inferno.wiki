@@ -42,4 +42,4 @@ The sep_nvram file size got consolidated.
 
 For Linux and macOS, use this command: `truncate -c -s 64K [path to disk images]/sep_nvram`
 
-For Windows: You're on your own. Just increase the file size to 65536 bytes while keeping the file contents intact.
+For Windows, use this command: `fsutil file seteof [path to disk images]\sep_nvram 65536`
