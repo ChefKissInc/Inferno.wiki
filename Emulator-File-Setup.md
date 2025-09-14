@@ -27,7 +27,7 @@ You must install `pyasn1` and `pyasn1-modules` from your distribution's package 
 ./QEMUAppleSilicon/build/qemu-img create -f raw nvram  8K
 ./QEMUAppleSilicon/build/qemu-img create -f raw effaceable 4K
 ./QEMUAppleSilicon/build/qemu-img create -f raw panic_log 1M
-./QEMUAppleSilicon/build/qemu-img create -f raw sep_nvram 2K
+./QEMUAppleSilicon/build/qemu-img create -f raw sep_nvram 64K
 ./QEMUAppleSilicon/build/qemu-img create -f raw sep_ssc 128K
 ```
 
