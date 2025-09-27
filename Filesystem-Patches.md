@@ -22,8 +22,8 @@ cp /Volumes/System/System/Library/Caches/com.apple.dyld/dyld_shared_cache_arm64e
 ```
 
 Patch script:
-  - fish: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw/refs/heads/master/PatchDYLD.fish
-  - other shells: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw/refs/heads/master/PatchDYLD.sh
+  - fish: https://git.chefkiss.dev/ChefKiss/QEMUAppleSiliconTools/raw/branch/master/PatchDYLD.fish
+  - other shells: https://git.chefkiss.dev/ChefKiss/QEMUAppleSiliconTools/raw/branch/master/PatchDYLD.sh
 
 Run like so:
 ```sh
