@@ -54,9 +54,9 @@ The largest file in `iPhone11_8_iPhone12_1_14.0_18A5351d_Restore` can be deleted
 
 The iOS version we are using is not signed, so we have to forge a ticket.
 
-Use this script: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw/refs/heads/master/create_apticket.py
+Use this script: https://git.chefkiss.dev/ChefKiss/QEMUAppleSiliconTools/raw/branch/master/create_apticket.py
 
-For your convenience, a ticket shsh is also provided: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw/refs/heads/master/ticket.shsh2
+For your convenience, a ticket shsh is also provided: https://git.chefkiss.dev/ChefKiss/QEMUAppleSiliconTools/raw/branch/master/ticket.shsh2
 
 Run the script like this:
 
@@ -79,7 +79,7 @@ It must be `Cebu B1` for t8030/iPhone 11.
 
 ### Prerequisites
 
-Ticket Creation Script: https://github.com/ChefKissInc/QEMUAppleSiliconTools/raw/refs/heads/master/create_septicket.py
+Ticket Creation Script: https://git.chefkiss.dev/ChefKiss/QEMUAppleSiliconTools/raw/branch/master/create_septicket.py
 
 `img4` utility from https://github.com/xerub/img4lib
 
