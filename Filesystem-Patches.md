@@ -4,7 +4,7 @@
 ## Attaching the Disk
 
 ```sh
-hdiutil attach -imagekey diskimage-class=CRawDiskImage -blocksize 4096 nvme.1
+hdiutil attach -imagekey diskimage-class=CRawDiskImage -blocksize 4096 root
 ```
 
 ## Enabling Write Access
