@@ -6,7 +6,7 @@ See also https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Running-&-Restorin
 
 ## The emulator may get stuck near "skipping unencrypted volume" or "SEP accepted IMG4".
 
-Just restart the emulator until it works, for now.
+Just restart the emulator until it works for now.
 
 ## Kernel panic "cannot find IOAESAccelerator".
 
@@ -16,11 +16,23 @@ User error. Likely one of two cases:
 
 ## Kernel panic similar to "panic(cpu 0 caller 0xfffffff009686590): "dart-sep (0xffffffe19b81c000): DART(DART) error: SID 0 TTBR invalid exception on read with DVA 0 (TTBR 0 SEG 0 PTE 0) ERROR_STATUS 0x80000001 TIME 0x45270237 TTE 0xffffffffffffffff AXI_ID 0)""
 
-User error. Bad SEP ROM or SEP Firmware.
+User error: bad SEP ROM or SEP Firmware.
 
 ## Can't mount disk or (re)mount it as read-write.
 
-User error. Outdated macOS version or other APFS driver.
+User error: outdated macOS version or other APFS driver.
+
+## "at24c-eeprom: Backing file size 65536 != 2048"
+
+The `sep_nvram` file size got consolidated.
+
+For Linux and macOS, use this command: `truncate -c -s 64K [path to disk images]/sep_nvram`
+
+For Windows, use this command: `fsutil file seteof [path to disk images]\sep_nvram 65536`
+
+## "Unable to send data to ASR. Sent 0 of 131092 bytes."
+
+We're not sure what's causing this. Some users have reported that starting from scratch (doing the entire wiki process again) helps. Others have reported that increasing RAM for the companion helps.
 
 ## Do the iServices like iCloud, App Store, etc work?
 
@@ -35,11 +47,3 @@ No. Feel free to implement PKA for the latter.
 No....? Stop asking stupid questions.
 
 Maybe in the future. Imaging being at [big coffee chain] and being asked if you can pay with Apple Pay. And you say "sure", while pulling out your Android device and starting the emulator.
-
-## Error "at24c-eeprom: Backing file size 65536 != 2048".
-
-The sep_nvram file size got consolidated.
-
-For Linux and macOS, use this command: `truncate -c -s 64K [path to disk images]/sep_nvram`
-
-For Windows, use this command: `fsutil file seteof [path to disk images]\sep_nvram 65536`
