@@ -21,14 +21,11 @@ Copy the original dyld into the same directory as the `PatchDYLD.fish` (for fish
 cp /Volumes/System/System/Library/Caches/com.apple.dyld/dyld_shared_cache_arm64e dyld_shared_cache_arm64e.orig
 ```
 
-Patch script:
-  - fish: https://git.chefkiss.dev/ChefKiss/QEMUAppleSiliconTools/raw/branch/master/PatchDYLD.fish
-  - other shells: https://git.chefkiss.dev/ChefKiss/QEMUAppleSiliconTools/raw/branch/master/PatchDYLD.sh
+Patch script: https://git.chefkiss.dev/ChefKiss/QEMUAppleSiliconTools/raw/branch/master/PatchDYLD.sh
 
 Run like so:
 ```sh
-sudo chmod +x ./PatchDYLD.fish && sudo ./PatchDYLD.fish # fish shell
-sudo chmod +x ./PatchDYLD.sh && sudo ./PatchDYLD.sh # other shells
+sudo chmod +x ./PatchDYLD.sh && sudo ./PatchDYLD.sh
 ```
 
 ## Disabling the Problematic Launch Services
