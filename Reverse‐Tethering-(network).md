@@ -84,6 +84,8 @@ Other software like `systemd-resolved` may automatically configure the IP of the
 
 Sometimes you may need to run a command in the emulated device, which is `ipconfig set en0 dhcp`. You can do this by installing bash to the device.
 
+Make sure to also pair the device using `idevicepair pair`.
+
 ## The connection is unstable
 
 Please be patient, the USB implementation is a bit wonky still.
