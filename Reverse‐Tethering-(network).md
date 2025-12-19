@@ -1,5 +1,7 @@
 Giving network access to the emulated device is simple. The companion gives network to the emulated device via reverse-tethering.
 
+# Setup
+
 First, we must instruct usbmuxd to use CDC-NCM/MBIM mode as the default, so that the emulated device can become USB ethernet.
 
 Edit the `usbmuxd` service configuration and add `USBMUXD_DEFAULT_DEVICE_MODE=3` to the environment variables.
@@ -61,3 +63,13 @@ sudo iptables -A FORWARD -i $SOURCE_IF -o $DEST_IF -j ACCEPT
 ```
 
 Please fill in `SOURCE_IF` and `DEST_IF` correctly. `SOURCE_IF` should be the interface the companion is getting internet from the host, and `DEST_IF` the emulated device USB ethernet. You can find them through standard means, e.g. `ip link`, `ifconfig`, etc.
+
+# Troubleshooting
+
+## I did all the steps, but the device still has no internet, shows up as unavailable, etc
+
+Sometimes you may need to run a command in the emulated device, which is `ipconfig set en0 dhcp`. You can do this by installing bash to the device.
+
+## The connection is unstable
+
+Please be patient, the USB implementation is a bit wonky still.
