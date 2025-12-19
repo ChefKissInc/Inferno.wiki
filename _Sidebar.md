@@ -3,4 +3,5 @@
 3. [Companion VM Setup](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Companion-VM-Setup)
 4. [Running & Restoring](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Running-&-Restoring)
 5. [Filesystem Patches](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Filesystem-Patches)
-5. [Frequently Asked Questions](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/FAQ)
+6. [Reverse-Tethering (network)](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Reverse%E2%80%90Tethering-(network)
+7. [Frequently Asked Questions](https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/FAQ)
