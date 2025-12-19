@@ -44,8 +44,9 @@ If you have a graphical DE, the process is straight forward, open the connection
 Enable IPv4 and IPv6 forwarding in sysctl, e.g.
 
 ```
-echo net.ipv4.ip_forward=1 >> /etc/sysctl.d/99_qemuas_forward.conf
-echo net.ipv6.conf.all.forwarding=1 >> /etc/sysctl.d/99_qemuas_forward.conf
+echo net.ipv4.ip_forward=1 | sudo tee /etc/sysctl.d/99_qemuas_forward.conf
+echo net.ipv6.conf.all.forwarding=1 | sudo tee -a /etc/sysctl.d/99_qemuas_forward.conf
+sudo sysctl -p
 ```
 
 Add forwarding rules from the companion to the emulated device USB ethernet like so:
@@ -54,9 +55,9 @@ Add forwarding rules from the companion to the emulated device USB ethernet like
 SOURCE_IF=enp0s2
 DEST_IF=enp0s3u1c4u2
 
-iptables -t nat -A POSTROUTING -o $SOURCE_IF -j MASQUERADE
-iptables -A FORWARD -i $DEST_IF -o $SOURCE_IF -m state --state RELATED,ESTABLISHED -j ACCEPT
-iptables -A FORWARD -i $SOURCE_IF -o $DEST_IF -j ACCEPT
+sudo iptables -t nat -A POSTROUTING -o $SOURCE_IF -j MASQUERADE
+sudo iptables -A FORWARD -i $DEST_IF -o $SOURCE_IF -m state --state RELATED,ESTABLISHED -j ACCEPT
+sudo iptables -A FORWARD -i $SOURCE_IF -o $DEST_IF -j ACCEPT
 ```
 
 Please fill in `SOURCE_IF` and `DEST_IF` correctly. `SOURCE_IF` should be the interface the companion is getting internet from the host, and `DEST_IF` the emulated device USB ethernet. You can find them through standard means, e.g. `ip link`, `ifconfig`, etc.
