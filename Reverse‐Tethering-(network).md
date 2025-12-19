@@ -45,7 +45,7 @@ Enable IPv4 and IPv6 forwarding in sysctl, e.g.
 
 ```
 echo net.ipv4.ip_forward=1 >> /etc/sysctl.d/99_qemuas_forward.conf
-echo net.ipv6.ip_forward=1 >> /etc/sysctl.d/99_qemuas_forward.conf
+echo net.ipv6.conf.all.forwarding=1 >> /etc/sysctl.d/99_qemuas_forward.conf
 ```
 
 Add forwarding rules from the companion to the emulated device USB ethernet like so:
