@@ -1,6 +1,6 @@
 ## panic(cpu 5 caller 0xfffffff008128668): "userspace panic: boot task failure: data-protection - exited due to exit(2)"
 
-The `chip-id` hack was removed and replaced with a one-instruction patch. This fixed things like Safari. However, as a side-effect, existing restores will no longer boot, as the data volume is tied to the chip identifier. Just do a fresh restore, making sure to use the latest filesystem patches.
+The `chip-id` hack was removed and replaced with a one-instruction patch. This fixed things like Safari and screenshots. However, as a side-effect, existing restores will no longer boot, as the data volume is tied to the chip identifier. Just do a fresh restore, making sure to use the latest filesystem patches.
 
 ## Home/App Switcher (including "Welcome to iPhone", "Swipe up to get started" screen) gesture does not work.
 
