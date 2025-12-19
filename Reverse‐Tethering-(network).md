@@ -64,6 +64,20 @@ sudo iptables -A FORWARD -i $SOURCE_IF -o $DEST_IF -j ACCEPT
 
 Please fill in `SOURCE_IF` and `DEST_IF` correctly. `SOURCE_IF` should be the interface the companion is getting internet from the host, and `DEST_IF` the emulated device USB ethernet. You can find them through standard means, e.g. `ip link`, `ifconfig`, etc.
 
+The emulated device should get an IP from a DHCP server running in the companion. The configuration for that may be required, it depends on your configuration.
+
+If you are using `dnsmasq`, you'll likely need rules like the following at `/etc/dnsmasq.conf`:
+
+```
+interface=enp0s3u1c4u2
+except-interface=enp0s2
+dhcp-range=192.168.178.50,192.168.178.150,12h
+dhcp-option=3,192.168.178.1
+dhcp-option=6,192.168.178.1
+```
+
+Other software like `systemd-resolved` may automatically configure the IP of the emulated device's interface correctly.
+
 # Troubleshooting
 
 ## I did all the steps, but the device still has no internet, shows up as unavailable, etc
