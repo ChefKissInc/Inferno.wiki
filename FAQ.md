@@ -4,7 +4,7 @@ The `chip-id` hack was removed and replaced with a one-instruction patch. This f
 
 ## Home/App Switcher (including "Welcome to iPhone", "Swipe up to get started" screen) gesture does not work.
 
-For the "Welcome to iPhone" screen, just restart the emulator after like 30 seconds to a minute (to allow the disk changes to flush).
+For the "Welcome to iPhone" screen, trigger the SOS screen and slide to power off, once the display is blank-ish quit/reset/restart the emulator.
 
 See also https://github.com/ChefKissInc/QEMUAppleSilicon/wiki/Running-&-Restoring#using-the-devices-buttons
 
