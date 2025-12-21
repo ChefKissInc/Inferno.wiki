@@ -64,5 +64,5 @@ And you're done. Note that you are now unable to boot without the `launchd_unsec
 
 Now, start the emulator once again and wait until data migration completes. You will see the setup screen. Enjoy!
 
-> [!DANGER]
+> [!CAUTION]
 > Do not set up a passcode! It is currently not functional!
