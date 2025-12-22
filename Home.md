@@ -18,12 +18,13 @@ Welcome to Apple Silicon emulation.
 - Reverse-tethering using libimobiledevice via companion VM
 - Display
 - MultiTouch
-- Emulated Secure Enclave (SEP ROM + SEP Firmware)
+- Secure Enclave emulation (SEP ROM + SEP Firmware)
 - DART IOMMU
 - Brightness stub
 - SmartIO DMA
 - Always-On Processor
 - Software rendering enabled via simple filesystem patches
+- SecureROM emulation
 
 ## Currently-Planned/WIP Features
 
