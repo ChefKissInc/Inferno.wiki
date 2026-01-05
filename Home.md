@@ -1,5 +1,10 @@
 Welcome to Apple Silicon emulation.
 
+> [!CAUTION]
+> This is a free and open-source project, now entirely funded by its users (no sponsors).
+> Please consider donating/tipping to keep Apple Silicon emulation free and open as it should be.
+> See details in the page footer.
+
 ## Supported Devices
 
 - iPhone 11 (boots to SpringBoard)
@@ -39,6 +44,10 @@ Welcome to Apple Silicon emulation.
 
 ## Upcoming iOS Version Support
 
-- Full iOS 14
+- iOS 13
+- all iOS 14
 - iOS 15
 - iOS 16
+- iOS 17
+- iOS 18
+- iOS 26
