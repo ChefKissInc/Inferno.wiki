@@ -5,8 +5,10 @@ Welcome to Apple Silicon emulation.
 > Please consider donating/tipping to keep Apple Silicon emulation free and open as it should be.
 > See details in the page footer.
 
-<img width="494" height="971" alt="Screenshot 2026-01-06 at 19 43 26" src="https://github.com/user-attachments/assets/975ba1c9-eeba-4f5f-917a-dfa4b82550ae" />
-<img width="494" height="971" alt="Screenshot 2026-01-06 at 19 43 55" src="https://github.com/user-attachments/assets/30d5e2f7-6e22-4aaf-b7b2-0e1a77640c73" />
+<p float="left">
+<img width="49%" alt="Screenshot 2026-01-06 at 19 43 26" src="https://github.com/user-attachments/assets/975ba1c9-eeba-4f5f-917a-dfa4b82550ae" />
+<img width="49%" alt="Screenshot 2026-01-06 at 19 43 55" src="https://github.com/user-attachments/assets/30d5e2f7-6e22-4aaf-b7b2-0e1a77640c73" />
+</p>
 
 
 ## Supported Devices
