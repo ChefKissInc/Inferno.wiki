@@ -6,9 +6,9 @@ Welcome to Apple Silicon emulation.
 > See details in the page footer.
 
 <p float="left">
-<img width="33%" alt="Screenshot 2026-01-06 at 19 43 26" src="https://github.com/user-attachments/assets/975ba1c9-eeba-4f5f-917a-dfa4b82550ae" />
-<img width="33%" alt="Screenshot 2026-01-06 at 19 50 56" src="https://github.com/user-attachments/assets/73038f58-a9a4-4f8a-84c7-c71344f333e8" />
-<img width="33%" alt="Screenshot 2026-01-06 at 19 43 55" src="https://github.com/user-attachments/assets/30d5e2f7-6e22-4aaf-b7b2-0e1a77640c73" />
+<img width="33%" alt="Screenshot 2026-01-06 at 19 43 26" src="https://github.com/user-attachments/assets/fe3e4243-5a8c-4aff-ae51-2a7f29597adc" />
+<img width="33%" alt="Screenshot 2026-01-06 at 19 50 56" src="https://github.com/user-attachments/assets/3d96a1cc-9794-4509-b500-1c35107efc8e" />
+<img width="33%" alt="Screenshot 2026-01-06 at 19 43 55" src="https://github.com/user-attachments/assets/f1d9d2c1-2c88-43e0-a8f3-d23c75b58e12" />
 </p>
 
 
