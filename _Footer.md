@@ -1,6 +1,4 @@
-# Please consider donating to help continue the project's development
-
-## The project is not funded/sponsored by anyone
+# Please tip us to keep our OSS project alive
 
 - PayPal or credit/debit card: https://ko-fi.com/chefkiss
 - BTC: `bc1qgu56kptepex2csuzl5nhzc4vxuj8c6ggjzhcem`
